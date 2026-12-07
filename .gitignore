@@ -1,0 +1,13 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 本地构建产物（如需构建流程，产物输出到 docs/ 再提交）
+node_modules/
+dist/
+.env
+.env.local
+*.log

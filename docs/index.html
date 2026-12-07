@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Site</title>
+<meta name="description" content="一个托管在 GitHub Pages 上的静态站点。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M9 22V10l7 5 7-5v12' fill='none' stroke='%23fff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>My Site</span>
+    </a>
+    <nav class="site-nav">
+      <a href="#about">关于</a>
+      <a href="#notes">笔记</a>
+      <a href="https://github.com/MTN-DHP/my-site" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">GitHub Pages · 静态托管</p>
+      <h1>你好，这里是我的站点。</h1>
+      <p class="lede">
+        这个页面由纯 HTML 和 CSS 写成，没有构建步骤，也没有外部依赖。
+        把文件放进 <code>docs/</code> 目录并推送到 <code>main</code> 分支，GitHub 就会自动发布。
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#notes">看看有什么</a>
+        <a class="btn" href="https://github.com/MTN-DHP/my-site" rel="noopener">查看源码</a>
+      </div>
+    </section>
+
+    <section id="about" class="grid" aria-labelledby="about-title">
+      <h2 id="about-title" class="section-title">关于这个站</h2>
+      <article class="card">
+        <h3>零依赖</h3>
+        <p>一张 HTML 加一份样式表，打开就能用。想换内容，直接改文件、提交、推送。</p>
+      </article>
+      <article class="card">
+        <h3>自动发布</h3>
+        <p>Pages 会跟随 <code>main</code> 分支的 <code>/docs</code> 目录，推送后一两分钟即生效。</p>
+      </article>
+      <article class="card">
+        <h3>随时替换</h3>
+        <p>以后接入 Vite、Astro 或任何框架时，把构建产物输出到 <code>docs/</code> 即可。</p>
+      </article>
+    </section>
+
+    <section id="notes" class="panel" aria-labelledby="notes-title">
+      <h2 id="notes-title" class="section-title">下一步</h2>
+      <ol class="steps">
+        <li>编辑 <code>docs/index.html</code>，替换成本站真正的内容。</li>
+        <li>需要新页面时，在 <code>docs/</code> 下新建 <code>.html</code>，用相对路径互链。</li>
+        <li>提交并推送：<code>git add -A &amp;&amp; git commit -m "更新站点" &amp;&amp; git push</code>。</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> My Site · 由 GitHub Pages 托管</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
