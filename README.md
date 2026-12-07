@@ -11,6 +11,7 @@
 ```
 docs/
   index.html          首页
+  resume.html         在线简历（单文件，样式与脚本全部内联）
   404.html            未找到页面
   .nojekyll           跳过 Jekyll 处理，保留下划线开头的文件
   assets/style.css    样式
